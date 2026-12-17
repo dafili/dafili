@@ -4,7 +4,7 @@
 
 # Renhua Wei · `dafili`
 
-**Seven tools shipped and running, 12 patches merged into other people's projects, 18 postmortems with the numbers still attached.**
+**Seven tools shipped and running, 14 patches merged into other people's projects, 34 postmortems with the numbers still attached.**
 
 Independent developer · Sichuan, China
 
@@ -47,37 +47,44 @@ Seven tools, all live, all built solo. Each one started as a problem I hit mysel
 
 Where I can add something a maintainer would otherwise have to write themselves, I send the test and the measurement instead of an opinion.
 
-### Merged — 12 pull requests across five repositories
+### Merged — 14 pull requests across six repositories
 
 | Repository | PRs | Change |
 |---|---|---|
-| **[magitech-ai/animas](https://github.com/magitech-ai/animas)** | [#53](https://github.com/magitech-ai/animas/pull/53) [#56](https://github.com/magitech-ai/animas/pull/56) [#57](https://github.com/magitech-ai/animas/pull/57) [#58](https://github.com/magitech-ai/animas/pull/58) [#61](https://github.com/magitech-ai/animas/pull/61) [#83](https://github.com/magitech-ai/animas/pull/83) [#84](https://github.com/magitech-ai/animas/pull/84) | `+565 −48` across seven — logger clipping on visible width and re-closing open SGR sequences, throttle windows driven by the monotonic clock, disposer wired before a service becomes visible, absolute and nested target paths in `Scaffold.start`, an `ERROR` level read as unset, and infinite recursion when `__cause__` loops back on itself. |
+| **[magitech-ai/animas](https://github.com/magitech-ai/animas)** | [#53](https://github.com/magitech-ai/animas/pull/53) [#56](https://github.com/magitech-ai/animas/pull/56) [#57](https://github.com/magitech-ai/animas/pull/57) [#58](https://github.com/magitech-ai/animas/pull/58) [#61](https://github.com/magitech-ai/animas/pull/61) [#83](https://github.com/magitech-ai/animas/pull/83) [#84](https://github.com/magitech-ai/animas/pull/84) [#122](https://github.com/magitech-ai/animas/pull/122) | `+724 −62` across eight — logger clipping on visible width and re-closing open SGR sequences, throttle windows driven by the monotonic clock, disposer wired before a service becomes visible, absolute and nested target paths in `Scaffold.start`, an `ERROR` level read as unset, infinite recursion when `__cause__` loops back on itself, and an HMR watch debounce flush that kept firing after the watcher stopped. |
 | **[daniel-ospina/tortoise](https://github.com/daniel-ospina/tortoise)** | [#14726](https://github.com/daniel-ospina/tortoise/pull/14726) | `+652 −55` — the `#appeal` section `appeal_url()` names, plus a guard on the fragment class. |
 | **[AfterShip/email-verifier](https://github.com/AfterShip/email-verifier)** | [#238](https://github.com/AfterShip/email-verifier/pull/238) [#235](https://github.com/AfterShip/email-verifier/pull/235) | `+282 −0` — pins the MX-before-dial ordering in `newSMTPClient` so it is offline and deterministic; covers `GenerateRandomEmail` and `getMD5Hash`, the two pure functions with none. |
 | **[RobinaMirbahar/railpulse-gemma-cloudrun](https://github.com/RobinaMirbahar/railpulse-gemma-cloudrun)** | [#3](https://github.com/RobinaMirbahar/railpulse-gemma-cloudrun/pull/3) | `+167 −8` — a guardrail that read a missing sensor as "no wind" now fails closed on unknown blocks, occupied sidings and unreadable wind. Nine failing tests written first, all nineteen green after. |
+| **[huggingface/legion](https://github.com/huggingface/legion)** | [#222](https://github.com/huggingface/legion/pull/222) | `+39 −4` — keyless endpoints now get the placeholder key `legion-no-key` instead of failing the auth check outright. |
 | **[HeyPuter/puter](https://github.com/HeyPuter/puter)** | [#4411](https://github.com/HeyPuter/puter/pull/4411) | `+19 −1` — install documentation: the Docker path the instructions skipped, reproduced before it was written up. |
 
-### Open — 4
+### Open — 15
 
-| Repository | Pull request | Change |
+| Repository | Pull requests | Change |
 |---|---|---|
-| **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** | [#8732](https://github.com/bytedance/deer-flow/pull/8732) | sandbox provisioner rollback, scoped to the Pod this request created rather than whatever the cleanup sweep found. |
-| **[tenstorrent/tt-metal](https://github.com/tenstorrent/tt-metal)** | [#63655](https://github.com/tenstorrent/tt-metal/pull/63655) | `+1 −1` — `RelWithDebugInfo` → `RelWithDebInfo`, a build-type typo that silently produced an unoptimised build. |
-| **[VeridionLabs/veridion](https://github.com/VeridionLabs/veridion)** | [#121](https://github.com/VeridionLabs/veridion/pull/121) [#120](https://github.com/VeridionLabs/veridion/pull/120) | the argument-less `SorobanClient` spec that broke `format:check`, and a timestamp-dependence detection plugin. |
+| **[AfterShip/email-verifier](https://github.com/AfterShip/email-verifier)** | [#242](https://github.com/AfterShip/email-verifier/pull/242) | classify resolver failures from the DNS error flags rather than their wording. |
+| **[OpenHands/extensions](https://github.com/OpenHands/extensions)** | [#1069](https://github.com/OpenHands/extensions/pull/1069) | count a merged or closed pull request as a complete dependency. |
+| **[OpenHands/software-agent-sdk](https://github.com/OpenHands/software-agent-sdk)** | [#7524](https://github.com/OpenHands/software-agent-sdk/pull/7524) [#7223](https://github.com/OpenHands/software-agent-sdk/pull/7223) | keep conversation and fire-and-forget webhook tasks referenced until they finish. |
+| **[VeridionLabs/veridion](https://github.com/VeridionLabs/veridion)** | [#121](https://github.com/VeridionLabs/veridion/pull/121) [#120](https://github.com/VeridionLabs/veridion/pull/120) | repair the argument-less `SorobanClient` spec that broke `format:check`, and a timestamp-dependence detection plugin. |
+| **[seasonedcc/seasoned-skills](https://github.com/seasonedcc/seasoned-skills)** | [#743](https://github.com/seasonedcc/seasoned-skills/pull/743) | refuse an explicit-cd command whose first-line directory is not there. |
+| **[taurheim/scrobblify](https://github.com/taurheim/scrobblify)** | [#239](https://github.com/taurheim/scrobblify/pull/239) [#238](https://github.com/taurheim/scrobblify/pull/238) [#236](https://github.com/taurheim/scrobblify/pull/236) [#223](https://github.com/taurheim/scrobblify/pull/223) | bound the chunk index and gate the job cap inside the insert, honour `UNREACHABLE_WORKER_PORT`, name the failing test files in the runner summary, and drop Spotify's Unknown Track / Unknown Artist rows at import. |
+| **[tenstorrent/tt-metal](https://github.com/tenstorrent/tt-metal)** | [#63655](https://github.com/tenstorrent/tt-metal/pull/63655) | `RelWithDebugInfo` → `RelWithDebInfo`, a build-type typo that silently produced an unoptimised build. |
+| **[xeprotocol/xe](https://github.com/xeprotocol/xe)** | [#1620](https://github.com/xeprotocol/xe/pull/1620) | wire `StoreReadErrors` into metrics and fail `store_readable` on new read errors. |
+| **[yukkcat/chatgpt2api](https://github.com/yukkcat/chatgpt2api)** | [#54](https://github.com/yukkcat/chatgpt2api/pull/54) [#53](https://github.com/yukkcat/chatgpt2api/pull/53) | emulate function tools on `/v1/chat/completions`, and report dropped tools instead of dropping them silently. |
 
-> Twelve merged, four open. I do not describe an open pull request as merged — that distinction is the whole subject of the writing below.
+> Fourteen merged, fifteen open. I do not describe an open pull request as merged — that distinction is the whole subject of the writing below.
 
 ---
 
 ## Writing
 
-Eighteen published postmortems in the Silent Failure series, each built around one real bug I hit, with the failing output kept in the post. Recent three:
+Thirty-four published postmortems in the Silent Failure series, each built around one real bug I hit, with the failing output kept in the post. Recent three:
 
-- **[#17 The reply that landed while the script was still waiting](https://dev.to/dafili/silent-failure-17-the-reply-that-landed-while-the-script-was-still-waiting-f8d)** — a `--wait 90` inner budget of 270 seconds against a 180-second outer timeout that always fired first, and the reply that had in fact posted in two seconds while the log said nothing happened.
-- **[#16 The sweep counted what I planned, not what I read](https://dev.to/dafili/silent-failure-16-the-sweep-counted-what-i-planned-not-what-i-read-3hmi)** — `skip article 5031601: <urlopen error timed out>` printed to stderr, and the sweep still exited `0` with a clean-looking count.
-- **[#15 The draft that existed and was never shown](https://dev.to/dafili/silent-failure-15-the-draft-that-existed-and-was-never-shown-22ga)** — two gates in one sync script that both failed open: `EXIT=0`, and `grep -c` for the draft returned 0.
+- **[#34 A Health Check Named store_readable That Could Only Fail on a Panic](https://dev.to/dafili/silent-failure-34-a-health-check-named-storereadable-that-could-only-fail-on-a-panic-31kl)** — `StoreReadErrors()` was incremented in eleven places and read by nobody; the `store_readable` health check could only go red if the sampling goroutine itself panicked.
+- **[#33 The Copy Button That Never Told Me It Failed](https://dev.to/dafili/silent-failure-33-the-copy-button-that-never-told-me-it-failed-2109)** — `navigator.clipboard?.writeText(address)` guards the property access but not the rejected promise: the API is `undefined` in a non-secure context, and a denied permission returns a rejection with no handler.
+- **[#32 Four Tildes in My Own Chat History Got My Reply Deleted](https://dev.to/dafili/silent-failure-32-four-tildes-in-my-own-chat-history-got-my-reply-deleted-16fp)** — when the assistant content was exactly `~~~~`, the relay returned `finish_reason=content_filter` while the HTTP status stayed `200`; an eight-variant probe showed only the four-tilde string triggered it.
 
-All eighteen live on [Dev.to](https://dev.to/dafili), mirrored to [Hashnode](https://mediaforge-studio.hashnode.dev).
+All thirty-four live on [Dev.to](https://dev.to/dafili), mirrored to [Hashnode](https://mediaforge-studio.hashnode.dev).
 
 ---
 
@@ -101,6 +108,6 @@ All eighteen live on [Dev.to](https://dev.to/dafili), mirrored to [Hashnode](htt
 
 **If you found a bug in something I shipped, tell me — the reproduction is worth more than the complaint.**
 
-<sub>Every number on this page was measured, not estimated. Where it was wrong, it was corrected in public. Counts last checked 2026-11-28.</sub>
+<sub>Every number on this page was measured, not estimated. Where it was wrong, it was corrected in public. Counts last checked 2026-12-18.</sub>
 
 </div>
