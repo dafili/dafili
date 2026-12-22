@@ -33,12 +33,6 @@ Seven tools, all live, all built solo. Each one started as a problem I hit mysel
 
 | | Project | What it does |
 |---|---|---|
-| 🔍 | **[Vaultcheck](https://vaultcheck.dafili.cn)** | Read-only Linux audit in one command: what is about to break, and did last night's backup actually run. Pure Python standard library, zero dependencies. |
-| 📊 | **[NPILift](https://npilift.dafili.cn)** | US provider data extraction. NPI-registered organisations filtered by specialty and state, exported to CSV with deduplication and quality scoring. |
-| 📡 | **[Recall Radar](https://recall.dafili.cn)** | Watches CPSC and FDA recall feeds against the SKUs you actually sell, and mails you the same day one matches. |
-| 📦 | **[eFiling Preflight](https://efiling.dafili.cn)** | Seven-point check of a CPC/GCC data file before the broker files it into ACE, where a bad file kills the shipment. |
-| 📄 | **[DocMatch](https://docmatch.dafili.cn)** | Invoice, packing list, test report: mismatches found line by line, each one tied to the regulation it breaks. |
-| 🚚 | **[ShipMargin](https://shipmargin.dafili.cn)** | Shopify orders against the carrier bill: which zones, weight bands and box presets leak money on shipping, and by how much. |
 | 🪵 | **[WIPLink](https://wiplink.com)** | Job tracking for 3–20 person woodworking shops. Scan a QR sticker at each stage; good and scrap counts land on the office board without the phone call. |
 
 ---
